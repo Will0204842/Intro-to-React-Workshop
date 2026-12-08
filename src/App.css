@@ -1,0 +1,61 @@
+/* UGAHacks 12 official colors. Artwork below is the user's own mascot. */
+:root {
+  font-family: "Courier Prime", "Courier New", monospace;
+  color: #0D1E2E;
+  background-color: #F7F4E5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid #52959E; outline-offset: 3px; }
+.site {
+  min-height: 100vh;
+  padding: clamp(18px, 4vw, 54px) 18px;
+  background: linear-gradient(155deg, #F7F4E5 0%, #F7F4E5 64%, #f6e8b5 100%);
+}
+.board {
+  max-width: 1000px; margin: 0 auto; background: #fffdf7;
+  border: 3px solid #0D1E2E; border-radius: 18px;
+  box-shadow: 13px 13px 0 #F8C62C; overflow: hidden;
+}
+.banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 28px 32px 0; background: #0D1E2E; color: #F7F4E5;
+}
+.banner-copy { padding-bottom: 28px; }
+.kicker { color: #F8C62C; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 8px 0 12px; font-family: "Drunken Hour", Georgia, serif; font-size: clamp(2.6rem, 6.8vw, 5rem); line-height: 1.02; }
+.subtitle { margin: 0; max-width: 37rem; line-height: 1.6; }
+.mascot { width: clamp(124px, 22vw, 215px); height: clamp(148px, 26vw, 235px); object-fit: contain; object-position: bottom center; align-self: end; }
+.content { padding: clamp(20px, 4vw, 42px); }
+.case-label { display: inline-block; background: #F8C62C; padding: 7px 12px; font-size: .75rem; font-weight: 700; letter-spacing: .07em; border-radius: 4px; transform: rotate(-1deg); }
+.section-title { margin: 22px 0 8px; font-family: Georgia, serif; font-size: 1.55rem; }
+.help { margin: 0 0 26px; color: #4c5861; line-height: 1.5; }
+.clue-form { display: flex; gap: 10px; margin: 16px 0 28px; }
+.clue-input { flex: 1; min-width: 0; padding: 14px 16px; border: 2px solid #52959E; border-radius: 9px; background: white; }
+.add-btn { padding: 14px 20px; color: #0D1E2E; border: 2px solid #0D1E2E; border-radius: 9px; background: #F8C62C; font-weight: 700; }
+.add-btn:hover { background: #eab625; }
+.clue-list { padding: 0; margin: 0; list-style: none; display: grid; gap: 12px; }
+.clue-card { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 13px 15px; border: 2px solid #a7c8cb; border-radius: 10px; background: #e5f1f1; }
+.clue-card.solved { border-color: #9dbc98; background: #e9f2e5; }
+.status-dot, .solve-btn { width: 40px; height: 40px; flex: 0 0 40px; display: grid; place-items: center; border-radius: 50%; background: #F8C62C; color: #0D1E2E; font-weight: 800; }
+.solve-btn { border: 2px solid #0D1E2E; }
+.solve-btn:hover { background: #eab625; }
+.clue-name { flex: 1; overflow-wrap: anywhere; font-weight: 600; }
+.clue-card.solved .clue-name { text-decoration: line-through; color: #44614c; }
+.remove-btn { border: 0; background: transparent; color: #9B3D35; font-size: 1.75rem; line-height: 1; padding: 7px; }
+.remove-btn:hover { color: #653215; }
+.empty-state { border: 2px dashed #52959E; border-radius: 12px; padding: 24px; text-align: center; }
+.footer { padding: 17px 30px; background: #1E502A; color: #F7F4E5; font-size: .82rem; letter-spacing: .04em; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 600px) {
+  .banner { padding: 20px 20px 0; }
+  .banner-copy { padding-bottom: 24px; }
+  .mascot { width: 104px; height: 145px; }
+  .clue-form { flex-direction: column; }
+  .add-btn { width: 100%; }
+  .clue-card { padding: 10px; }
+}
